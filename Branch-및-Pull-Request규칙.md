@@ -1,5 +1,5 @@
 ## Branch 컨벤션
-**{Feat | Fix | Refactor}/{본인이름}#{이슈번호}**
+**[Feat | Fix | Refactor]/[본인이름]#[이슈번호]**
 ```
 기능추가 : Feat/juyeoeng#2
 버그수정 : Fix/kingyong#14
