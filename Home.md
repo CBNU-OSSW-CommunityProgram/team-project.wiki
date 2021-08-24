@@ -8,6 +8,7 @@
 ## 📝 규칙
 * [변수 규칙](https://github.com/CBNU-OSSW-CommunityProgram/team-project/wiki/Git-%ED%94%8C%EB%A1%9C%EC%9A%B0)
 * [Commit 규칙](https://github.com/CBNU-OSSW-CommunityProgram/team-project/wiki/commit-rule)
+* [Branch & PR 규칙](https://github.com/CBNU-OSSW-CommunityProgram/team-project/wiki/Branch-%EB%B0%8F-Pull-Request%EA%B7%9C%EC%B9%99)
 
 ## 🗓 일정
 * [회의록](https://github.com/CBNU-OSSW-CommunityProgram/team-project/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D)
