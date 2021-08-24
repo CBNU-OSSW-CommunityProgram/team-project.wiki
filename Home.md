@@ -6,7 +6,7 @@
 |------|---|---|---|
 
 ## 📝 규칙
-* [변수 규칙](https://github.com/CBNU-OSSW-CommunityProgram/team-project/wiki/Git-%ED%94%8C%EB%A1%9C%EC%9A%B0)
+* [Code 규칙](https://github.com/CBNU-OSSW-CommunityProgram/team-project/wiki/Git-%ED%94%8C%EB%A1%9C%EC%9A%B0)
 * [Commit 규칙](https://github.com/CBNU-OSSW-CommunityProgram/team-project/wiki/commit-rule)
 * [Branch & PR 규칙](https://github.com/CBNU-OSSW-CommunityProgram/team-project/wiki/Branch-%EB%B0%8F-Pull-Request%EA%B7%9C%EC%B9%99)
 
