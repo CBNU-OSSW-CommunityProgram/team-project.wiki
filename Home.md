@@ -5,6 +5,9 @@
 |신주영<br>[(juyeong)](https://github.com/juyeong-chungbuk)|김동용<br>[(kingyong9169)](https://github.com/kingyong9169)|김지인<br>[(jin0825)](https://github.com/jin0825)|오병욱<br>[(ohby00)](https://github.com/ohby00)|
 |------|---|---|---|
 
+## 📒특강자료
+* [특강자료](https://docs.google.com/presentation/d/1ARR0AB5UXRAVxH81W_jcvnOZjxKeQlf2XoK-knkEne0/edit#slide=id.p)
+
 ## 📝 규칙
 * [Code 규칙](https://github.com/CBNU-OSSW-CommunityProgram/team-project/wiki/Git-%ED%94%8C%EB%A1%9C%EC%9A%B0)
 * [Commit 규칙](https://github.com/CBNU-OSSW-CommunityProgram/team-project/wiki/commit-rule)
