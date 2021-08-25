@@ -4,6 +4,9 @@
 기능추가 : juyeoeng/Feat#2
 버그수정 : kingyong/Fix#14
 리팩토링 : kingyong/Refactor#5
+코드 포맷팅 : kingyong/Style#7
+잡일 : kingyong/Chore#4
+문서 : kingyong/Doc#6
 ```
 
 ## Pull Request 컨벤션
