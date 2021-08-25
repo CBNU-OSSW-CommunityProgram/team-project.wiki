@@ -1,9 +1,9 @@
 ## Branch 컨벤션
-**[Feat | Fix | Refactor]/[본인이름]#[이슈번호]**
+**[본인이름]/[Feat | Fix | Refactor]#[이슈번호]**
 ```
-기능추가 : Feat/juyeoeng#2
-버그수정 : Fix/kingyong#14
-리팩토링 : Refactor/kingyong#5
+기능추가 : juyeoeng/Feat#2
+버그수정 : kingyong/Fix#14
+리팩토링 : kingyong/Refactor#5
 ```
 
 ## Pull Request 컨벤션
