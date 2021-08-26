@@ -3,7 +3,7 @@
 <a href="https://docs.google.com/presentation/d/1ARR0AB5UXRAVxH81W_jcvnOZjxKeQlf2XoK-knkEne0/edit#slide=id.p">특강자료</a>
 
 <h3>🚫규칙</h3>
-<a href="https://github.com/CBNU-OSSW-CommunityProgram/team-project/wiki/%F0%9F%9A%AB%EA%B7%9C%EC%B9%99%F0%9F%9A%AB">우리의 협업 규칙</a><br>
+<a href="https://github.com/CBNU-OSSW-CommunityProgram/team-project/wiki/%F0%9F%9A%AB%EA%B7%9C%EC%B9%99%F0%9F%9A%AB">우리의 협업 규칙</a>
 
 <h3>📋컨벤션</h3>
 <a href="https://github.com/CBNU-OSSW-CommunityProgram/team-project/wiki/Code-%EC%BB%A8%EB%B2%A4%EC%85%98">Code 컨벤션</a><br>
