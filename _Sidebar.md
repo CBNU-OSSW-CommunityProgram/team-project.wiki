@@ -10,7 +10,7 @@
 
 <h3>📋컨벤션</h3>
 <a href="https://github.com/CBNU-OSSW-CommunityProgram/team-project/wiki/Code-%EC%BB%A8%EB%B2%A4%EC%85%98">Code 컨벤션</a><br>
-<a href="https://github.com/CBNU-OSSW-CommunityProgram/team-project/wiki/Commit-%EA%B7%9C%EC%B9%99">Commit 컨벤션</a><br>
+<a href="https://github.com/CBNU-OSSW-CommunityProgram/team-project/wiki/Commit-%EC%BB%A8%EB%B2%A4%EC%85%98">Commit 컨벤션</a><br>
 <a href="https://github.com/CBNU-OSSW-CommunityProgram/team-project/wiki/Issue,-Branch-%EB%B0%8F-Pull-Request-%EC%BB%A8%EB%B2%A4%EC%85%98">Branch & PR 컨벤션</a>
 
 <h3>🗓일정</h3>
