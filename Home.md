@@ -11,6 +11,9 @@
 ## 🐰역할🐹
 * [역할](https://github.com/CBNU-OSSW-CommunityProgram/team-project/wiki/%F0%9F%90%B0%EC%97%AD%ED%95%A0%F0%9F%90%B9)
 
+## 🚫규칙
+* [우리의 협업 규칙](https://github.com/CBNU-OSSW-CommunityProgram/team-project/wiki/%F0%9F%9A%AB%EA%B7%9C%EC%B9%99%F0%9F%9A%AB)
+
 ## 📝 컨벤션
 * [Code 컨벤션](https://github.com/CBNU-OSSW-CommunityProgram/team-project/wiki/Code-%EC%BB%A8%EB%B2%A4%EC%85%98)
 * [Commit 컨벤션](https://github.com/CBNU-OSSW-CommunityProgram/team-project/wiki/Commit-%EC%BB%A8%EB%B2%A4%EC%85%98)
